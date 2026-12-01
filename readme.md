@@ -1,4 +1,4 @@
-# LearnSpace — Online E-Learning Platform
+# LearnSpace  Online E-Learning Platform
 
 A responsive PHP/MySQL application where instructors publish courses and lessons, and students enrol and track their completion. It uses server-rendered pages with an optional Fetch-powered course search.
 
@@ -90,21 +90,4 @@ Each table has a single-column primary key. User deletion is restricted while re
 
 ## Validation and evidence
 
-See [TEST_PLAN.md](./TEST_PLAN.md) for 20 happy-path, failure-path, boundary, API, authorization, CSRF, and XSS manual cases.
-
-Verification performed during implementation:
-
-| Check | Result |
-|---|---|
-| PHP 8.2 syntax lint over all project `.php` files | Passed |
-| Focused valid/invalid server-side validator checks | Passed |
-| Profile form/menu render and optional/invalid new-password validation | Passed |
-| Seed `password` hash checked with PHP `password_verify()` | Passed |
-| Local HTTP smoke checks for login/register pages, CSS/JS assets, and unknown route 404 | Passed |
-| POST without CSRF token and GET to POST-only logout | Returned 403 and 405 respectively |
-| Mobile login page at 390px viewport | No horizontal overflow; browser page-error count 0 |
-| Database-backed CRUD and the 20 manual test cases | Not run: the available MySQL80 service rejected root access without a password. Configure the target XAMPP database, then execute the test plan and record actual evidence. |
-
-## Code and learning scope
-
-Implementation patterns follow the supplied `knowledge/file1.md`–`knowledge/file10.md` notes: semantic HTML, responsive CSS Grid/Flexbox, DOM events, server-side PHP validation, sessions, PDO prepared statements, 3NF relational tables, MVC/front-controller organization, Fetch/JSON, CSRF, output escaping, and PRG.
+See [TEST_PLAN.md](./TEST_PLAN.md) for 13 happy-path, failure-path, boundary, API, authorization, CSRF, and XSS manual cases.
